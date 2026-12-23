@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Chegada Frios Aurora — 23/12/2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eef2f5; --paper:#ffffff; --ink:#12212e; --muted:#5a6d7c;
+    --line:#d8e2ea; --navy:#0d2f4a; --navy2:#123f61; --ice:#e6f0f7;
+    --accent:#c8102e; --accent-soft:#fdecee;
+    --amber:#8a5a00; --amber-bg:#fff3d6; --amber-line:#e8c15a;
+    --green:#14663e; --green-bg:#e6f4ec;
+    --shadow:0 18px 50px rgba(13,47,74,.14);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b141c; --paper:#12202d; --ink:#eef4f9; --muted:#a7b9c7;
+      --line:#273d4f; --navy:#0a2439; --navy2:#103550; --ice:#183044;
+      --accent:#ff5a70; --accent-soft:#3a1a22;
+      --amber:#ffd27a; --amber-bg:#3a2d10; --amber-line:#8a6a1f;
+      --green:#7bd6a4; --green-bg:#143527;
+      --shadow:0 18px 50px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    padding:28px 16px calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  }
+  .sheet{max-width:880px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+
+  /* Cabeçalho */
+  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:30px 36px 26px;position:relative}
+  header::after{content:"";position:absolute;inset:auto 0 0 0;height:5px;background:var(--accent)}
+  .toprow{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:900;letter-spacing:.14em;font-size:15px;text-transform:uppercase}
+  .brand span{display:block;font-weight:600;letter-spacing:.06em;font-size:11px;opacity:.75;text-transform:none;margin-top:3px}
+  .tag{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 13px;white-space:nowrap}
+  h1{font-size:clamp(30px,5.4vw,46px);line-height:1.04;font-weight:900;margin:22px 0 8px;letter-spacing:-.01em}
+  h1 .when{color:#ffd27a}
+  .subtitle{margin:0;font-size:16px;line-height:1.5;opacity:.88;max-width:620px}
+
+  .body{padding:28px 36px 32px}
+
+  /* Produto */
+  .product{display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--ice);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .flake{flex:0 0 auto;width:58px;height:58px;border-radius:16px;background:var(--navy);display:grid;place-items:center}
+  .flake svg{width:32px;height:32px;stroke:#bfe0f7}
+  .product h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:800;line-height:1.15}
+  .product p{margin:5px 0 0;color:var(--muted);font-size:14.5px;line-height:1.45}
+  .sku{margin-left:auto;text-align:right}
+  .sku small{display:block;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .sku strong{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:700}
+
+  /* Fatos principais */
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 0}
+  .fact{border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+  .fact small{display:block;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+  .fact strong{font-size:clamp(19px,3vw,24px);font-weight:800;line-height:1.1;display:block}
+  .fact span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+  .fact.alert{background:var(--amber-bg);border-color:var(--amber-line)}
+  .fact.alert strong{color:var(--amber)}
+  .fact.alert span{color:var(--amber)}
+
+  /* Lojas */
+  h3.section{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:30px 0 12px}
+  .stores{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .row{display:grid;grid-template-columns:1fr auto auto;gap:10px 22px;align-items:center;padding:16px 20px}
+  .row + .row{border-top:1px solid var(--line)}
+  .row.head{background:var(--ice);padding:11px 20px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .store strong{font-size:17px;font-weight:800;display:block}
+  .store span{color:var(--muted);font-size:13px;font-family:"IBM Plex Mono",monospace}
+  .qty{text-align:right;min-width:118px}
+  .qty strong{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}
+  .qty span{display:block;color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+  .row.total{background:var(--navy);color:#fff}
+  .row.total .store span,.row.total .qty span{color:rgba(255,255,255,.72)}
+  .row.total .qty strong{font-size:24px}
+
+  /* Conferência */
+  .check{margin-top:22px;background:var(--green-bg);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .check h3{margin:0 0 12px;font-size:16px;font-weight:800;color:var(--green)}
+  .check ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+  .check li{position:relative;padding-left:28px;font-size:14.5px;line-height:1.45}
+  .check li::before{content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:6px;border:2px solid var(--green);background:transparent}
+  .check li b{font-weight:800}
+  .warn{margin-top:14px;background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;line-height:1.55}
+  .warn b{color:var(--accent)}
+
+  footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 36px 26px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.5}
+  .print-btn{
+    appearance:none;border:0;cursor:pointer;min-height:48px;
+    background:var(--accent);color:#fff;font:inherit;font-weight:800;font-size:15px;
+    border-radius:12px;padding:13px 22px;display:inline-flex;align-items:center;gap:9px;
+  }
+  .print-btn:hover{filter:brightness(1.08)}
+  .print-btn svg{width:18px;height:18px;stroke:#fff}
+  @media (prefers-color-scheme: dark){ .print-btn{color:#fff} }
+
+  @media (max-width:640px){
+    body{padding:0 0 max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+    .sheet{border-radius:0;border-left:0;border-right:0}
+    header{padding:24px 20px 22px}
+    .body{padding:20px 16px 24px}
+    footer{padding:18px 16px 22px}
+    .facts{grid-template-columns:1fr}
+    .sku{margin-left:0;text-align:left}
+    .row{grid-template-columns:1fr auto auto;gap:8px 14px;padding:14px 16px}
+    .row.head{display:none}
+    .store strong{font-size:15px}
+    .qty{min-width:0}
+    .qty strong{font-size:17px}
+    .row.total .qty strong{font-size:18px}
+    .check ul{grid-template-columns:1fr}
+    .print-btn{width:100%;justify-content:center}
+  }
+
+  @media print{
+    :root{--bg:#fff;--paper:#fff;--ink:#12212e;--muted:#5a6d7c;--line:#d8e2ea;--ice:#e6f0f7;--amber:#8a5a00;--amber-bg:#fff3d6;--amber-line:#e8c15a;--green:#14663e;--green-bg:#e6f4ec;--accent:#c8102e;--accent-soft:#fdecee;--shadow:none}
+    body{padding:0;background:#fff}
+    .sheet{border:0;border-radius:0;box-shadow:none;max-width:none}
+    .print-btn{display:none}
+    header,.row.total,.flake{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .fact,.check,.warn,.product,.row.total{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    @page{margin:12mm}
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <header>
+    <div class="toprow">
+      <div class="brand">Claeck<span>Supermercado União da Família</span></div>
+      <div class="tag">AVISO DE CHEGADA · FRIOS</div>
+    </div>
+    <h1>Chega amanhã, <span class="when">23/12</span>,<br>nas 4 lojas</h1>
+    <p class="subtitle">Produto frio da Aurora com entrega programada para quarta-feira, 23 de dezembro de 2026. Preparem o recebimento e o espaço na câmara fria.</p>
+  </header>
+
+  <div class="body">
+
+    <section class="product" aria-label="Produto">
+      <div class="flake" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg>
+      </div>
+      <div>
+        <h2>Linguiça de Frango Aurora</h2>
+        <p>Granel · pacote de 5&nbsp;kg · caixa com 25&nbsp;kg</p>
+      </div>
+      <div class="sku"><small>SKU</small><strong>111069</strong></div>
+    </section>
+
+    <section class="facts" aria-label="Resumo">
+      <div class="fact">
+        <small>Entrega</small>
+        <strong>23/12/2026</strong>
+        <span>quarta-feira · amanhã</span>
+      </div>
+      <div class="fact alert">
+        <small>Vencimento do produto</small>
+        <strong>29/12/2026</strong>
+        <span>terça-feira · validade curta</span>
+      </div>
+      <div class="fact">
+        <small>Total da rede</small>
+        <strong>65 caixas</strong>
+        <span>1.625 kg nas 4 lojas</span>
+      </div>
+    </section>
+
+    <h3 class="section">Quantidade por loja</h3>
+    <section class="stores" aria-label="Quantidade por loja">
+      <div class="row head"><div>Loja</div><div class="qty">Caixas</div><div class="qty">Peso</div></div>
+
+      <div class="row">
+        <div class="store"><strong>Loja 01 — Jerusalém</strong><span>Pedido 89354</span></div>
+        <div class="qty"><strong>15 cx</strong></div>
+        <div class="qty"><strong>375 kg</strong></div>
+      </div>
+      <div class="row">
+        <div class="store"><strong>Loja 02 — Santana</strong><span>Pedido 89355</span></div>
+        <div class="qty"><strong>20 cx</strong></div>
+        <div class="qty"><strong>500 kg</strong></div>
+      </div>
+      <div class="row">
+        <div class="store"><strong>Loja 03 — Jardim Fluminense</strong><span>Pedido 89356</span></div>
+        <div class="qty"><strong>10 cx</strong></div>
+        <div class="qty"><strong>250 kg</strong></div>
+      </div>
+      <div class="row">
+        <div class="store"><strong>Loja 04 — Aracapé</strong><span>Pedido 89357</span></div>
+        <div class="qty"><strong>20 cx</strong></div>
+        <div class="qty"><strong>500 kg</strong></div>
+      </div>
+
+      <div class="row total">
+        <div class="store"><strong>Total</strong><span>4 lojas</span></div>
+        <div class="qty"><strong>65 cx</strong></div>
+        <div class="qty"><strong>1.625 kg</strong></div>
+      </div>
+    </section>
+
+    <section class="check" aria-label="Conferência no recebimento">
+      <h3>Conferência no recebimento</h3>
+      <ul>
+        <li>Conferir <b>caixas e kg</b> com o pedido da sua loja antes de assinar.</li>
+        <li>Verificar <b>temperatura e refrigeração</b> do produto na descarga.</li>
+        <li>Conferir o <b>vencimento 29/12/2026</b> em todas as caixas.</li>
+        <li>Recusar caixa <b>avariada, molhada ou sem refrigeração</b> e registrar na nota.</li>
+        <li>Guardar de imediato na <b>câmara fria</b>, sem deixar no depósito.</li>
+        <li>Divergência de quantidade: <b>avisar o Comercial</b> no mesmo dia.</li>
+      </ul>
+    </section>
+
+    <div class="warn">
+      <b>Atenção ao vencimento:</b> o produto vence em <b>29/12/2026</b>, seis dias após a entrega.
+      Expor e girar o estoque com prioridade — o que vence primeiro sai primeiro — para não sobrar produto vencido na loja.
+    </div>
+
+  </div>
+
+  <footer>
+    <div>Pedidos finalizados em 22/12/2026 · Aurora (Cooperativa Central Aurora Alimentos)<br>Comercial Claeck</div>
+    <button class="print-btn" type="button" onclick="window.print()">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      Imprimir / Salvar PDF
+    </button>
+  </footer>
+
+</main>
+</body>
+</html>
