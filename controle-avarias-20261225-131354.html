@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de Avarias — 749 - TIJUCA ALIMENTOS LTDA</title>
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#0f1b2d;--mut:#64748b;--line:#e5e9f0;
+--acc:#2563eb;--acc2:#7c3aed;--track:#e8edf5;--shadow:0 1px 3px rgba(15,27,45,.08)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.wrap{max-width:1240px;margin:0 auto;padding:20px 16px 40px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+justify-content:space-between;margin-bottom:20px}
+h1{margin:0;font-size:24px;letter-spacing:-.02em}
+h1 small{display:block;font-size:13px;font-weight:500;color:var(--mut);
+letter-spacing:0;margin-top:2px}
+.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);
+border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+padding:18px;box-shadow:var(--shadow)}
+.kpi .l{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--mut);
+text-transform:uppercase}
+.kpi .v{font-size:26px;font-weight:750;letter-spacing:-.02em;margin:4px 0 2px}
+.kpi .s{font-size:12px;color:var(--mut)}
+.kpi.hl{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:0}
+.kpi.hl .l,.kpi.hl .s{color:rgba(255,255,255,.8)}
+h2{margin:0 0 14px;font-size:16px}
+h2 span{font-weight:500;color:var(--mut);font-size:12px;margin-left:6px}
+.two{grid-template-columns:minmax(260px,360px) 1fr;margin-bottom:14px}
+.ins{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.donut{display:flex;flex-direction:column;align-items:center;gap:14px}
+.legend{width:100%;display:grid;gap:6px}
+.legend div{display:flex;align-items:center;gap:8px;font-size:13px}
+.legend i{width:10px;height:10px;border-radius:3px;flex:none}
+.legend b{margin-left:auto}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);
+text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);font-weight:700}
+td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:right;
+font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+tfoot td{font-weight:700}
+.bar{height:8px;border-radius:99px;background:var(--track);overflow:hidden;min-width:90px}
+.bar i{display:block;height:100%;border-radius:99px;
+background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.insight{display:flex;gap:12px}
+.insight .ic{font-size:22px}
+.insight p{margin:2px 0 0;color:var(--mut);font-size:13px}
+.insight strong{font-size:14px}
+.produtos table{min-width:1080px;font-size:12.5px}
+.produtos th,.produtos td{text-align:left;padding:8px}
+.produtos th.num,.produtos td.num{text-align:right;white-space:nowrap}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:20px}
+@page{size:A4 landscape;margin:10mm}
+@media print{
+body{background:#fff;font-size:12px}
+.wrap{max-width:none;padding:0}
+.no-print{display:none!important}
+.card{box-shadow:none;break-inside:avoid}
+.produtos{break-inside:auto}
+.kpis{grid-template-columns:repeat(6,1fr)}
+.kpi .v{font-size:19px}
+.two{grid-template-columns:300px 1fr}
+.ins{grid-template-columns:repeat(4,1fr)}
+.scroll{overflow:visible}
+table{min-width:0}
+.produtos table{min-width:0;font-size:10.5px}
+.produtos th,.produtos td{padding:5px 6px}
+thead{display:table-header-group}
+tr{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Controle de Avarias — 749 - TIJUCA ALIMENTOS LTDA<small>Claeck Supermercados · código do fornecedor &quot;749&quot; · posição de 22/12/2026 · gerado em 25/12/2026</small></h1>
+<button class="btn no-print" type="button" onclick="window.print()">Imprimir / salvar PDF</button>
+</header>
+
+<section class="grid kpis">
+<div class="card kpi ">
+<div class="l">Avarias registradas</div>
+<div class="v">12</div>
+<div class="s">registros lançados</div>
+</div><div class="card kpi ">
+<div class="l">Quantidade total</div>
+<div class="v">20,13</div>
+<div class="s">unidades avariadas</div>
+</div><div class="card kpi hl">
+<div class="l">Valor total</div>
+<div class="v">R$ 287,11</div>
+<div class="s">soma das avarias</div>
+</div><div class="card kpi ">
+<div class="l">Lojas com avaria</div>
+<div class="v">4</div>
+<div class="s">estabelecimentos com registro</div>
+</div><div class="card kpi ">
+<div class="l">Valor médio por registro</div>
+<div class="v">R$ 23,93</div>
+<div class="s">ticket médio da avaria</div>
+</div><div class="card kpi ">
+<div class="l">Custo médio por unidade</div>
+<div class="v">R$ 14,26</div>
+<div class="s">valor ÷ quantidade</div>
+</div>
+</section>
+
+<section class="grid two">
+<div class="card"><h2>Valor por loja</h2><div class="donut">
+      <svg width="200" height="200" viewBox="0 0 42 42" role="img"
+           aria-label="Participação de cada loja no valor das avarias">
+        <circle cx="21" cy="21" r="15.915" fill="none" stroke="#e8edf5" stroke-width="6"/>
+        <circle cx="21" cy="21" r="15.915" fill="none"
+        stroke="#2563eb" stroke-width="6"
+        stroke-dasharray="32.3783776253004 67.6216223746996"
+        stroke-dashoffset="25">
+        <title>LOJA 01 - JERUSALEM: 32,78%</title></circle><circle cx="21" cy="21" r="15.915" fill="none"
+        stroke="#7c3aed" stroke-width="6"
+        stroke-dasharray="28.808317369649263 71.19168263035074"
+        stroke-dashoffset="-7.778377625300401">
+        <title>LOJA 04 - ARACAPÉ: 29,21%</title></circle><circle cx="21" cy="21" r="15.915" fill="none"
+        stroke="#0891b2" stroke-width="6"
+        stroke-dasharray="25.527344920065477 74.47265507993453"
+        stroke-dashoffset="-36.98669499494966">
+        <title>LOJA 02 - SANTANA: 25,93%</title></circle><circle cx="21" cy="21" r="15.915" fill="none"
+        stroke="#d97706" stroke-width="6"
+        stroke-dasharray="11.685960084984849 88.31403991501514"
+        stroke-dashoffset="-62.91403991501514">
+        <title>LOJA 03 - FLUMINENSE: 12,09%</title></circle>
+        <text x="21" y="20.5" text-anchor="middle" font-size="3.6" font-weight="700"
+              fill="#0f1b2d">R$ 287,11</text>
+        <text x="21" y="25" text-anchor="middle" font-size="2.2" fill="#64748b">valor total</text>
+      </svg>
+      <div class="legend">
+        <div>
+          <i style="background:#2563eb"></i>
+          LOJA 01 - JERUSALEM<b>32,78%</b></div><div>
+          <i style="background:#7c3aed"></i>
+          LOJA 04 - ARACAPÉ<b>29,21%</b></div><div>
+          <i style="background:#0891b2"></i>
+          LOJA 02 - SANTANA<b>25,93%</b></div><div>
+          <i style="background:#d97706"></i>
+          LOJA 03 - FLUMINENSE<b>12,09%</b></div>
+      </div></div></div>
+<div class="card"><h2>Resultado por estabelecimento</h2>
+      <div class="scroll"><table>
+        <thead><tr>
+          <th>Estabelecimento</th><th>Avarias</th><th>Quantidade</th>
+          <th>% valor</th><th>Valor</th><th></th>
+        </tr></thead>
+        <tbody>
+          <tr>
+            <td>LOJA 01 - JERUSALEM</td>
+            <td>4</td>
+            <td>12,51</td>
+            <td>32,78%</td>
+            <td>R$ 94,11</td>
+            <td style="width:140px"><div class="bar"><i style="width:100%"></i></div></td>
+          </tr><tr>
+            <td>LOJA 04 - ARACAPÉ</td>
+            <td>4</td>
+            <td>4,55</td>
+            <td>29,21%</td>
+            <td>R$ 83,86</td>
+            <td style="width:140px"><div class="bar"><i style="width:89.10849006481777%"></i></div></td>
+          </tr><tr>
+            <td>LOJA 02 - SANTANA</td>
+            <td>2</td>
+            <td>2,04</td>
+            <td>25,93%</td>
+            <td>R$ 74,44</td>
+            <td style="width:140px"><div class="bar"><i style="width:79.0989267878015%"></i></div></td>
+          </tr><tr>
+            <td>LOJA 03 - FLUMINENSE</td>
+            <td>2</td>
+            <td>1,03</td>
+            <td>12,09%</td>
+            <td>R$ 34,70</td>
+            <td style="width:140px"><div class="bar"><i style="width:36.87174582934864%"></i></div></td>
+          </tr>
+        </tbody>
+        <tfoot><tr>
+          <td>Total</td>
+          <td>12</td>
+          <td>20,13</td>
+          <td>100,00%</td>
+          <td>R$ 287,11</td>
+          <td></td>
+        </tr></tfoot>
+      </table></div></div>
+</section>
+
+<section class="grid ins">
+<div class="card insight">
+<div class="ic" aria-hidden="true">◎</div>
+<div><strong>Concentração por categoria</strong><p>As 2 maiores categorias (FRIOS, GRANJEIRO) somam 100,00% do valor perdido.</p></div>
+</div><div class="card insight">
+<div class="ic" aria-hidden="true">▦</div>
+<div><strong>Concentração por fornecedor</strong><p>749 - TIJUCA ALIMENTOS LTDA responde por 100,00% do valor total. Boa base para negociar trocas e bonificações.</p></div>
+</div><div class="card insight">
+<div class="ic" aria-hidden="true">▤</div>
+<div><strong>Loja em destaque</strong><p>LOJA 01 - JERUSALEM lidera em valor (R$ 94,11). Já LOJA 02 - SANTANA tem a maior avaria média por registro: R$ 37,22.</p></div>
+</div><div class="card insight">
+<div class="ic" aria-hidden="true">⚠</div>
+<div><strong>Categoria de maior ticket</strong><p>FRIOS tem a avaria mais cara por registro (R$ 25,52), com 7 ocorrências.</p></div>
+</div>
+</section>
+
+<section class="card produtos">
+<h2>Produtos <span>12 registro(s)</span></h2>
+<div class="scroll"><table>
+<thead><tr>
+<th>SKU</th><th>EAN</th><th>Descrição do Produto</th><th>Loja</th>
+<th class="num">Valor Unitário</th>
+<th class="num">Quantidade</th><th class="num">Valor Total</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>90159</td>
+<td>7898959029950</td>
+<td>OVO CAIPIRA GRANDE C/10UN TIJUCA</td>
+<td>LOJA 01 - JERUSALEM</td>
+
+<td class="num">R$ 6,00</td>
+<td class="num">10</td>
+<td class="num">R$ 60,00</td>
+</tr><tr>
+<td>90159</td>
+<td>7898959029950</td>
+<td>OVO CAIPIRA GRANDE C/10UN TIJUCA</td>
+<td>LOJA 01 - JERUSALEM</td>
+
+<td class="num">R$ 6,00</td>
+<td class="num">1</td>
+<td class="num">R$ 6,00</td>
+</tr><tr>
+<td>104405</td>
+<td>7898959029981</td>
+<td>OVO CAIPIRA GRANDE C/20UN TIJUCA</td>
+<td>LOJA 04 - ARACAPÉ</td>
+
+<td class="num">R$ 14,00</td>
+<td class="num">1</td>
+<td class="num">R$ 14,00</td>
+</tr><tr>
+<td>36098</td>
+<td>7898930906065</td>
+<td>OVO TIJUCA BCO GRANDE C/20UN</td>
+<td>LOJA 04 - ARACAPÉ</td>
+
+<td class="num">R$ 9,50</td>
+<td class="num">2</td>
+<td class="num">R$ 19,00</td>
+</tr><tr>
+<td>36098</td>
+<td>7898930906065</td>
+<td>OVO TIJUCA BCO GRANDE C/20UN</td>
+<td>LOJA 01 - JERUSALEM</td>
+
+<td class="num">R$ 9,50</td>
+<td class="num">1</td>
+<td class="num">R$ 9,50</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 04 - ARACAPÉ</td>
+
+<td class="num">R$ 30,99</td>
+<td class="num">1,06</td>
+<td class="num">R$ 32,91</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 04 - ARACAPÉ</td>
+
+<td class="num">R$ 36,49</td>
+<td class="num">0,49</td>
+<td class="num">R$ 17,95</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 03 - FLUMINENSE</td>
+
+<td class="num">R$ 30,99</td>
+<td class="num">0,56</td>
+<td class="num">R$ 17,48</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 03 - FLUMINENSE</td>
+
+<td class="num">R$ 36,49</td>
+<td class="num">0,47</td>
+<td class="num">R$ 17,22</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 02 - SANTANA</td>
+
+<td class="num">R$ 36,49</td>
+<td class="num">0,51</td>
+<td class="num">R$ 18,46</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 02 - SANTANA</td>
+
+<td class="num">R$ 36,49</td>
+<td class="num">1,53</td>
+<td class="num">R$ 55,98</td>
+</tr><tr>
+<td>153831</td>
+<td>53831</td>
+<td>QUEIJO TIJUCA COALHO KG</td>
+<td>LOJA 01 - JERUSALEM</td>
+
+<td class="num">R$ 36,49</td>
+<td class="num">0,51</td>
+<td class="num">R$ 18,61</td>
+</tr>
+</tbody>
+<tfoot><tr>
+<td colspan="5">Total (12 registro(s))</td>
+<td class="num">20,13</td>
+<td class="num">R$ 287,11</td>
+</tr></tfoot>
+</table></div>
+</section>
+
+<p class="foot">Valores em R$ · relatório gerado a partir dos filtros da pesquisa ·
+desenvolvido para JMarySystems</p>
+</div>
+</body>
+</html>
