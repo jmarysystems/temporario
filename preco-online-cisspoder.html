@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como registrar preço on-line no CISSPoder — passo a passo</title>
+<style>
+  :root{--azul:#0b3d91;--azul2:#1256c9;--verde:#137333;--verde-bg:#e6f4ea;--amarelo:#b06000;--amarelo-bg:#fef7e0;--vermelho:#b3261e;--vermelho-bg:#fce8e6;--cinza:#5f6368;--borda:#dadce0;--fundo:#f8f9fa}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Segoe UI,Arial,Helvetica,sans-serif;background:var(--fundo);color:#202124;line-height:1.55}
+  header{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;padding:34px 20px 28px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header .wrap{padding:0}
+  h1{margin:0 0 8px;font-size:30px;line-height:1.2}
+  header p{margin:0;opacity:.92;font-size:16px}
+  main{padding:26px 0 50px}
+  .alerta{border-radius:12px;padding:16px 18px;margin:0 0 22px;border:1px solid}
+  .alerta strong{display:block;margin-bottom:4px}
+  .alerta.amarelo{background:var(--amarelo-bg);border-color:#f5d48a;color:#5b3b00}
+  .alerta.verde{background:var(--verde-bg);border-color:#a8dab5;color:#0d4420}
+  .alerta.vermelho{background:var(--vermelho-bg);border-color:#f2b8b5;color:#601410}
+  h2{font-size:21px;margin:30px 0 12px;color:var(--azul)}
+  .passo{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:18px 20px 16px;margin:0 0 14px;display:flex;gap:16px;box-shadow:0 1px 3px rgba(60,64,67,.08)}
+  .num{flex:0 0 38px;width:38px;height:38px;border-radius:50%;background:var(--azul2);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  .passo h3{margin:2px 0 6px;font-size:17px}
+  .passo p{margin:0 0 8px}
+  .passo p:last-child{margin-bottom:0}
+  .caminho{display:inline-block;background:#e8f0fe;color:var(--azul);border:1px solid #c2d7fb;border-radius:8px;padding:3px 10px;font-weight:600;font-size:14px;margin:2px 0 6px}
+  .obs{color:var(--cinza);font-size:14px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--borda);border-radius:12px;overflow:hidden;font-size:14px}
+  th{background:var(--azul);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+  td{padding:9px 12px;border-top:1px solid var(--borda)}
+  td.novo{font-weight:700;color:var(--verde);background:var(--verde-bg)}
+  td.nao{color:var(--cinza)}
+  .legenda{font-size:13px;color:var(--cinza);margin-top:8px}
+  ul.check{list-style:none;padding:0;margin:0}
+  ul.check li{background:#fff;border:1px solid var(--borda);border-radius:10px;padding:11px 14px 11px 42px;margin:0 0 9px;position:relative}
+  ul.check li::before{content:"✓";position:absolute;left:14px;top:10px;color:var(--verde);font-weight:800}
+  .btn{display:inline-block;background:var(--azul2);color:#fff;text-decoration:none;border-radius:9px;padding:10px 18px;font-weight:600;margin-top:6px}
+  .btn:hover{background:var(--azul)}
+  footer{color:var(--cinza);font-size:13px;text-align:center;padding:0 20px 34px}
+  @media(max-width:640px){h1{font-size:24px}.passo{flex-direction:column;gap:10px}table{font-size:12px}th,td{padding:8px}}
+  @media print{body{background:#fff}.btn{display:none}.passo,ul.check li{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Como registrar preço on-line no CISSPoder</h1>
+    <p>Passo a passo para alterar o preço de venda <strong>on-line</strong> de um produto em todas as lojas de uma vez.</p>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="alerta amarelo">
+    <strong>⚠ Antes de tudo: confirme se é on-line ou off-line</strong>
+    Sempre que pedirem uma alteração de preço, confirme primeiro se é <strong>on-line</strong> ou <strong>off-line</strong>.
+    Geralmente a alteração é <strong>off-line</strong> — o on-line é a exceção. Nunca presuma on-line de um pedido genérico de “altera o preço”.
+    Este passo a passo é só para o preço <strong>on-line</strong>.
+  </div>
+
+  <h2>Passo a passo</h2>
+
+  <div class="passo">
+    <div class="num">1</div>
+    <div>
+      <h3>Abra a tela de alteração de preços por empresa</h3>
+      <span class="caminho">Compras &gt; Alteração de Preços por Empresa</span>
+      <p>É essa tela que mostra o mesmo produto em todas as empresas (lojas) ao mesmo tempo, uma linha por loja.</p>
+    </div>
+  </div>
+
+  <div class="passo">
+    <div class="num">2</div>
+    <div>
+      <h3>Marque “Alteração de Preços On-line” em Opções</h3>
+      <p>No canto superior direito, em <strong>Opções</strong>, marque a caixa <strong>Alteração de Preços On-line</strong>.</p>
+      <p class="obs">Atenção à pegadinha: com a caixa <strong>desmarcada</strong>, a grade começa com a coluna Preço de Venda On-line e depois a Off-line; com a caixa <strong>marcada</strong>, a ordem inverte — Off-line primeiro, On-line depois. Confira o estado da caixa antes de digitar, não só a ordem das colunas.</p>
+    </div>
+  </div>
+
+  <div class="passo">
+    <div class="num">3</div>
+    <div>
+      <h3>Digite o SKU do produto</h3>
+      <p>No campo <strong>Produto</strong> (pesquisa com <strong>F5</strong>), digite o <strong>SKU</strong> e pressione <strong>Enter</strong>.</p>
+      <p>Confira o SKU e a descrição que aparecem ao lado do campo. A grade lista uma linha por empresa — <strong>0001, 0002, 0003 e 0004</strong> (as 4 lojas) — com os preços on-line e off-line atuais lado a lado.</p>
+    </div>
+  </div>
+
+  <div class="passo">
+    <div class="num">4</div>
+    <div>
+      <h3>Altere só a coluna Preço de Venda On-line</h3>
+      <p>Digite o novo preço na célula <strong>Preço de Venda On-line</strong> de cada empresa que deve mudar. Se o preço vale para todas as lojas, altere <strong>as 4 linhas</strong> — inclusive a linha que estiver zerada (,00).</p>
+      <p class="obs">Não toque na coluna Preço de Venda Off-line nem nas colunas de promoção. As colunas on-line e off-line ficam vizinhas: releia cada célula alterada antes de salvar.</p>
+    </div>
+  </div>
+
+  <div class="passo">
+    <div class="num">5</div>
+    <div>
+      <h3>Salve pelo disquete</h3>
+      <p>Clique no <strong>disquete Salvar</strong> da barra de ferramentas.</p>
+      <p>Aparece a mensagem: <em>“Dados gravados com sucesso! Deseja continuar a alteração de preços deste produto?”</em></p>
+      <p>Clique em <strong>Não</strong> para encerrar esse produto — a tela limpa e fica pronta para o próximo SKU. Clique em <strong>Sim</strong> só se ainda houver outra alteração no mesmo produto.</p>
+    </div>
+  </div>
+
+  <div class="passo">
+    <div class="num">6</div>
+    <div>
+      <h3>Confira e reporte</h3>
+      <p>Anote o <strong>SKU</strong>, a <strong>descrição</strong> e o <strong>novo preço on-line de cada loja</strong>. Se houver mais produtos, repita do passo 3.</p>
+    </div>
+  </div>
+
+  <h2>Exemplo (do vídeo de treinamento)</h2>
+  <p>Produto <strong>113454 — SAND TOP BASIC BCO/BCO/AZ 41/42 HAV</strong>: o preço on-line estava diferente em cada loja e foi igualado para <strong>R$ 49,99</strong> nas 4 empresas.</p>
+  <table>
+    <thead>
+      <tr><th>Empresa</th><th>Preço on-line antes</th><th>Preço on-line novo</th><th>Preço off-line</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>0001 — Loja 01</td><td>R$ 58,99</td><td class="novo">R$ 49,99</td><td class="nao">não alterado</td></tr>
+      <tr><td>0002 — Loja 02</td><td>R$ 58,99</td><td class="novo">R$ 49,99</td><td class="nao">não alterado</td></tr>
+      <tr><td>0003 — Loja 03</td><td>R$ 0,00</td><td class="novo">R$ 49,99</td><td class="nao">não alterado</td></tr>
+      <tr><td>0004 — Loja 04</td><td>R$ 54,99</td><td class="novo">R$ 49,99</td><td class="nao">não alterado</td></tr>
+    </tbody>
+  </table>
+  <p class="legenda">Repare na Loja 03: o on-line estava zerado (,00) e mesmo assim a linha foi alterada, porque o preço valia para todas as lojas. Depois de salvar pelo disquete, a resposta no diálogo de sucesso foi <strong>Não</strong>.</p>
+
+  <h2>Checklist rápido</h2>
+  <ul class="check">
+    <li>Confirmei que a alteração é <strong>on-line</strong> (e não off-line, que é o caso geral).</li>
+    <li>Abri <strong>Compras &gt; Alteração de Preços por Empresa</strong>.</li>
+    <li>Marquei <strong>Alteração de Preços On-line</strong> em Opções e conferi a caixa, não só a ordem das colunas.</li>
+    <li>Digitei o <strong>SKU</strong> em Produto, dei Enter e conferi SKU/descrição.</li>
+    <li>Alterei só a coluna <strong>Preço de Venda On-line</strong>, em todas as lojas pedidas (inclusive linha zerada).</li>
+    <li>Não mexi em off-line nem em promoções; reli cada célula.</li>
+    <li>Salvei pelo <strong>disquete</strong> e cliquei <strong>Não</strong> no diálogo de sucesso.</li>
+    <li>Reportei SKU, descrição e preço on-line novo por loja.</li>
+  </ul>
+
+  <div class="alerta vermelho" style="margin-top:22px">
+    <strong>Erros mais comuns</strong>
+    Alterar a coluna off-line achando que é a on-line (elas ficam lado a lado e trocam de ordem conforme a caixa de Opções);
+    esquecer uma loja — principalmente a que está zerada; e presumir que o pedido era on-line sem confirmar.
+  </div>
+
+  <p><a class="btn" href="https://claecksupermercado.dataciss.com.br/" target="_blank" rel="noopener">Abrir o portal CISSPoder</a></p>
+
+</main>
+<footer>Procedimento registrado a partir do vídeo de treinamento de 26/12/2026 · JMarySystems</footer>
+</body>
+</html>
