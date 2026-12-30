@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encartes Claeck — Produtos com preços diferentes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6fb;color:#17233b}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 40px}
+header{background:linear-gradient(135deg,#0b3d91,#1769d6);color:#fff;border-radius:18px;padding:28px 30px;box-shadow:0 10px 28px rgba(11,61,145,.22)}
+h1{margin:0 0 8px;font-size:clamp(24px,4vw,38px);line-height:1.15}
+.sub{font-size:16px;opacity:.94;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.card{background:#fff;border-radius:14px;padding:16px;text-align:center;box-shadow:0 3px 14px rgba(23,35,59,.08)}
+.card b{display:block;font-size:30px;color:#0b3d91}.card span{font-size:13px;color:#5b6b84}
+.table-wrap{overflow-x:auto;background:#fff;border-radius:16px;box-shadow:0 5px 22px rgba(23,35,59,.1)}
+table{width:100%;border-collapse:collapse;min-width:920px}
+th{background:#0b3d91;color:#fff;padding:13px 12px;text-align:center;font-size:13px;line-height:1.35;vertical-align:middle}
+th.grupo-a{background:#1456b8}th.grupo-b{background:#8a1538}th.vip-h{background:#f2b705;color:#17233b}
+td{padding:13px 12px;border-bottom:1px solid #e4eaf3;vertical-align:middle}
+tr:nth-child(even) td{background:#f8faff}
+.num{text-align:center;color:#7a8799;width:42px}.produto{font-weight:700;min-width:230px}
+.preco{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.vip{font-weight:700;color:#8a5a00}td.sem{color:#9aa6b8;font-weight:400}
+td.divergente{background:#ffe3e3!important;color:#9b111e;font-weight:800;box-shadow:inset 0 0 0 1px #f3a6ad}
+td.vip.divergente{background:#fff0b8!important;color:#7a4d00;box-shadow:inset 0 0 0 1px #e8c84a}
+.diferenca{text-align:center;font-weight:700;color:#9b111e;white-space:nowrap;line-height:1.45}
+.legenda,.obs{background:#fff;border-radius:14px;padding:16px 18px;margin-top:16px;line-height:1.6;font-size:14px;box-shadow:0 3px 14px rgba(23,35,59,.07)}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-weight:700;margin-right:6px}
+.chip.venda{background:#ffe3e3;color:#9b111e}.chip.vip{background:#fff0b8;color:#7a4d00}
+footer{text-align:center;color:#718096;font-size:13px;margin-top:18px}
+@media(max-width:720px){.cards{grid-template-columns:repeat(2,1fr)}header{padding:22px}}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}header,.card,.table-wrap,.legenda,.obs{box-shadow:none}@page{size:A4 landscape;margin:10mm}}
+</style></head><body><main class="wrap">
+<header><h1>Encartes Claeck — produtos com preços diferentes</h1>
+<div class="sub"><strong>Encarte 28 a 31/12/2026</strong> × <strong>Encarte 29/12/2026 a 03/01/2027</strong><br>Produtos que estão nos dois encartes com preço de venda ou preço Claeck VIP diferente. Conferência em 30/12/2026.</div></header>
+<section class="cards">
+<div class="card"><b>88</b><span>produtos no encarte<br>28 a 31/12/2026</span></div>
+<div class="card"><b>33</b><span>produtos no encarte<br>29/12/2026 a 03/01/2027</span></div>
+<div class="card"><b>28</b><span>produtos em comum<br>nos dois encartes</span></div>
+<div class="card"><b>9</b><span>com preço diferente<br>19 com mesmo preço</span></div>
+</section>
+<div class="table-wrap"><table>
+<thead><tr><th rowspan="2">#</th><th rowspan="2">Produto</th><th class="grupo-a" colspan="2">Encarte 28 a 31/12/2026</th><th class="grupo-b" colspan="2">Encarte 29/12/2026 a 03/01/2027</th><th rowspan="2">Diferença<br><small>(2º encarte − 1º encarte)</small></th></tr>
+<tr><th class="grupo-a">Preço de Venda</th><th class="vip-h">Claeck VIP</th><th class="grupo-b">Preço de Venda</th><th class="vip-h">Claeck VIP</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td class="produto">Vinho Frisante Del Grano 750ml</td><td class="preco divergente">R$ 21,99</td><td class="preco vip sem">—</td><td class="preco divergente">R$ 19,99</td><td class="preco vip sem">—</td><td class="diferenca">Venda −R$ 2,00</td></tr>
+<tr><td class="num">2</td><td class="produto">Gin Rock&#x27;s 1L sabores</td><td class="preco divergente">R$ 32,90</td><td class="preco vip sem">—</td><td class="preco divergente">R$ 29,99</td><td class="preco vip sem">—</td><td class="diferenca">Venda −R$ 2,91</td></tr>
+<tr><td class="num">3</td><td class="produto">Whisky White Horse 1L</td><td class="preco divergente">R$ 59,90</td><td class="preco vip sem">—</td><td class="preco divergente">R$ 64,90</td><td class="preco vip sem">—</td><td class="diferenca">Venda +R$ 5,00</td></tr>
+<tr><td class="num">4</td><td class="produto">Cerveja Heineken long neck 330ml</td><td class="preco divergente">R$ 6,99</td><td class="preco divergente vip">R$ 5,99</td><td class="preco divergente">R$ 6,49</td><td class="preco divergente vip sem">—</td><td class="diferenca">Venda −R$ 0,50<br>VIP: sem VIP no 2º encarte</td></tr>
+<tr><td class="num">5</td><td class="produto">Cerveja Lokal lata 350ml</td><td class="preco divergente">R$ 2,79</td><td class="preco divergente vip">R$ 2,49</td><td class="preco divergente">R$ 2,49</td><td class="preco divergente vip sem">—</td><td class="diferenca">Venda −R$ 0,30<br>VIP: sem VIP no 2º encarte</td></tr>
+<tr><td class="num">6</td><td class="produto">Cerveja puro malte Império lata 350ml (lata branca)</td><td class="preco divergente">R$ 3,49</td><td class="preco vip">R$ 3,39</td><td class="preco divergente">R$ 3,69</td><td class="preco vip">R$ 3,39</td><td class="diferenca">Venda +R$ 0,20</td></tr>
+<tr><td class="num">7</td><td class="produto">Cerveja Michelob Ultra long neck 330ml</td><td class="preco ">R$ 6,99</td><td class="preco divergente vip">R$ 6,49</td><td class="preco ">R$ 6,99</td><td class="preco divergente vip">R$ 5,99</td><td class="diferenca">VIP −R$ 0,50</td></tr>
+<tr><td class="num">8</td><td class="produto">Cerveja Antarctica Original lata 350ml</td><td class="preco ">R$ 4,99</td><td class="preco divergente vip">R$ 4,49</td><td class="preco ">R$ 4,99</td><td class="preco divergente vip">R$ 4,69</td><td class="diferenca">VIP +R$ 0,20</td></tr>
+<tr><td class="num">9</td><td class="produto">Cerveja Itaipava lata 350ml</td><td class="preco ">R$ 2,99</td><td class="preco divergente vip">R$ 2,79</td><td class="preco ">R$ 2,99</td><td class="preco divergente vip">R$ 2,89</td><td class="diferenca">VIP +R$ 0,10</td></tr>
+</tbody></table></div>
+<div class="legenda"><span class="chip venda">vermelho</span> preço de venda divergente &nbsp; <span class="chip vip">amarelo</span> preço Claeck VIP divergente &nbsp; <strong>—</strong> sem preço Claeck VIP naquele encarte.</div>
+<div class="obs"><strong>Observações da conferência:</strong> no encarte de 29/12/2026 a 03/01/2027, Heineken long neck 330ml e Lokal lata 350ml aparecem só com o preço azul, sem selo Claeck VIP. A Império comparada é a lata branca 350ml; o mesmo encarte também traz uma lata azul a R$ 3,49/VIP R$ 2,99. A etiqueta do Whisky White Horse 1L no segundo encarte traz o texto “Jack Daniel's” repetido, provável erro na arte.</div>
+<footer>Claeck Supermercados — comparativo gerado em 30/12/2026</footer>
+</main></body></html>
